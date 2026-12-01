@@ -1,0 +1,10 @@
+{
+  "name": "Terse B2B",
+  "notes": "Example profile showing the declaration contract. Copy this, rename it, and relax only what the voice genuinely requires.",
+  "relax": {
+    "parataxis": "Register is deliberately clipped. Stacked short sentences carry the pressure, and merging them into flowing prose kills the close."
+  },
+  "params": {
+    "burstiness_floor": 0.20
+  }
+}
